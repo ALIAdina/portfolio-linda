@@ -27,10 +27,10 @@ const myproject_data = [
   },
   {
     p_n1: 4,
-    p_name: "ecommerce (en cours..)",
+    p_name: "ecommerce (en cours...)",
     p_img: project4,
     p_github: "https://github.com/ALIAdina/ecommerce-app",
-    p_demo: "https://github.com/ALIAdina/ecommerce-app",
+    p_demo: "https://ecommerce-app-17w3.onrender.com/",
   },
   {
     p_n1: 5,
