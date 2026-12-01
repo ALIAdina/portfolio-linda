@@ -11,10 +11,9 @@ const Hero = () => {
 </h1>
 
 <p>
-  Je suis développeuse Fullstack spécialisée dans la création
-  d'applications web modernes et responsives avec React et Node.js.
-  Je recherche une alternance en développement web.
-</p>
+I am a Full-Stack Developer specializing in building modern, responsive web applications using React and Node.js.
+
+I am currently looking for a work-study opportunity in web development.</p>
       <div className="hero_action">
         <div className="hero_connect"><a href='#contact'>
             Connect with mem</a>
